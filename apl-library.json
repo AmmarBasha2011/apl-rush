@@ -1,0 +1,20 @@
+{
+  "name": "rush",
+  "package": "rush",
+  "version": "1.0.0",
+  "title": "مكتبة rush — مكتبة rush للغة APL للغة APL",
+  "description": "مكتبة rush للغة APL. كلمات عربية للغة APL تلف حزمة rush.",
+  "entry": "rush_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rush"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rush"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rush"
+}
