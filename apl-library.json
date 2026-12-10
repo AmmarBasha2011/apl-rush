@@ -3,7 +3,7 @@
  "package": "rush",
  "version": "1.0.0",
  "title": "مكتبة rush للغة APL",
- "description": "مكتبة rush للغة APL. كلمات عربية للغة APL تلف حزمة rush.",
+ "description": "خوارزميات تحديد المعدّل بأسماء عربية: الدلاء والحدود.",
  "entry": "rush_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
