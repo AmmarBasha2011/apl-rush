@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة rush للغة APL
 
 مكتبة rush للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rush`.
